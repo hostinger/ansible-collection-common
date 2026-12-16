@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.11.0](https://github.com/hostinger/ansible-collection-common/compare/v0.10.0...v0.11.0) (2026-12-16)
+
+
+### Features
+
+* add zizmor unpinned-action check ([#49](https://github.com/hostinger/ansible-collection-common/issues/49)) ([248fc86](https://github.com/hostinger/ansible-collection-common/commit/248fc86cd63af9d44f80b09731ab2e3de12e6142))
+* Update CODWOENERS ([#43](https://github.com/hostinger/ansible-collection-common/issues/43)) ([fa45f7d](https://github.com/hostinger/ansible-collection-common/commit/fa45f7da080efd72f00ec73bbba7b54e505e1337))
+
+
+### Reverts
+
+* remove zizmor stub (public repo can't call private reusable workflow) ([#50](https://github.com/hostinger/ansible-collection-common/issues/50)) ([fa86de3](https://github.com/hostinger/ansible-collection-common/commit/fa86de3d7c078c749723e2808b17b6ee473bd0e3))
+
 ## [0.10.0](https://github.com/hostinger/ansible-collection-common/compare/v0.9.2...v0.10.0) (2026-09-07)
 
 
