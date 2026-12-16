@@ -1,0 +1,16 @@
+---
+name: zizmor
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+      - '.github/zizmor.yml'
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  zizmor:
+    uses: hostinger/actions/.github/workflows/zizmor-scan.yaml@main
